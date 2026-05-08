@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# ZenML
+.zen/local_stores/
+
+# Models cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
